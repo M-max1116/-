@@ -1,0 +1,120 @@
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style type="text/css">
+
+/* フォントの読み込み */
+@import url('https://fonts.googleapis.com/css2?family=Comfortaa:wght@500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;700&display=swap');
+
+/* 全体設定 */
+*{
+font-family: 'Zen Kaku Gothic New', sans-serif;
+color: #262626;
+font-size: 12px;
+font-weight: 400;
+letter-spacing: 0.05em;
+line-height: 2.0em;
+box-sizing: border-box;
+padding: 0;
+margin: 0;
+list-style-type: none;
+text-decoration:none;
+}
+
+body{
+width: 100vw;
+background-color: #F4F4F4;
+overflow-x: hidden;
+}
+
+.wrap{
+max-width: 700px;
+min-height: 100vh;
+padding: 40px 25px 0;
+margin: 50px auto 30px;
+}
+
+/* リンク文字 */
+a{
+transition: 0.1s;
+border-bottom: 1px dotted #0033CC;/* ★リンク文字の下線の色 */
+}
+
+a:hover{
+color: #0033CC;/* ★リンク文字をホバーした時の文字色 */
+}
+
+/* 強調文 */
+strong{
+font-weight: 700;
+color: #0033CC;/* ★強調文の文字色 */
+}
+
+/* 見出し */
+h2,{
+font-family: 'Comfortaa', 'Zen Kaku Gothic New', sans-serif;
+}
+
+h2{
+font-size: 14px;
+padding-bottom: 10px;
+text-align: center;
+position: relative;
+margin-bottom: 30px;
+}
+
+
+
+/* セクション（見出し＋本文のセット） */
+.section{
+width: 100%;
+margin: 0 auto 60px;
+overflow: hidden;
+padding: 40px 12% 60px;
+border-radius: 28px;
+background: #F4F4F4;
+box-shadow:  12px 12px 18px #e0e0e0, -9px -9px 18px #ffffff;
+}
+
+/* 500px以下のデバイスでの見え方 */
+@media screen and (max-width: 500px) {
+.wrap{
+margin-top: 0;
+padding-top: 25px;
+}
+
+main{
+margin-top: 20px;
+}
+
+.section{
+padding-left: 9%;
+padding-right: 9%;
+margin-bottom: 50px;
+}
+
+input[type="text"],input[type="radio"],input[type="button"],input[type="reset"],select,textarea{
+width: 100%;
+margin-bottom: -30px;
+}
+
+input[type="submit"]{
+font-size: 12px;
+}
+
+.code{
+margin-bottom: 0;
+}
+
+</style>
+
+<div class="wrap">
+<!-- ↓ここからメインコンテンツ↓ -->
+<main>
+<div class="section">
+<h2>タイトル</h2>
+<p>ここに本文を入れてください。</p>
+<br>
+メニュー以外のリンクは<a href="■">こんなふう</a>。
+<strong>強調文はこんなふうになります。</strong></p>
+</div>
